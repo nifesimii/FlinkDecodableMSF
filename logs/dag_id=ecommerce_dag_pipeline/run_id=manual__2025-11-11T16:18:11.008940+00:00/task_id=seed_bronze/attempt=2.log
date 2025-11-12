@@ -1,0 +1,11 @@
+{"timestamp":"2025-11-11T16:21:00.950237","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-11T16:21:00.951586","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-11T16:21:02.840777","level":"info","event":"Seeding bronze...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T16:21:02.842019","level":"info","event":"Checking Trino connection (attempt 1/10)...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T16:21:03.845201","level":"info","event":"failed after 3 attempts","logger":"trino.client"}
+{"timestamp":"2025-11-11T16:21:03.847902","level":"warning","event":"Trino not ready: (trino.exceptions.TrinoConnectionError) failed to execute: HTTPConnectionPool(host='trino-coordinator', port=8080): Max retries exceeded with url: /v1/statement (Caused by NameResolutionError(\"<urllib. Retrying in 15s...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T16:21:18.859290","level":"info","event":"Checking Trino connection (attempt 2/10)...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T16:21:19.713166","level":"info","event":"failed after 3 attempts","logger":"trino.client"}
+{"timestamp":"2025-11-11T16:21:19.747019Z","level":"error","event":"Server indicated the task shouldn't be running anymore. Terminating process","detail":{"detail":{"reason":"not_running","message":"TI is no longer in the running state and task should terminate","current_state":"failed"}},"logger":"task"}
+{"timestamp":"2025-11-11T16:21:19.715767","level":"warning","event":"Trino not ready: (trino.exceptions.TrinoConnectionError) failed to execute: HTTPConnectionPool(host='trino-coordinator', port=8080): Max retries exceeded with url: /v1/statement (Caused by NameResolutionError(\"<urllib. Retrying in 15s...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T16:21:24.960170Z","level":"error","event":"Task killed!","logger":"task"}

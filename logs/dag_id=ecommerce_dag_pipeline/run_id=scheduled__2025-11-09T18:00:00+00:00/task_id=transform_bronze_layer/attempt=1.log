@@ -1,0 +1,2 @@
+{"timestamp":"2025-11-10T00:26:44.154025","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-10T00:26:44.154981","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}

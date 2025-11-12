@@ -1,0 +1,7 @@
+{"timestamp":"2025-11-12T06:57:15.206442","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-12T06:57:15.207640","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-12T06:57:15.317045","level":"info","event":"Ending pipeline","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:57:15.317708","level":"info","event":"Pipeline completed successfully for pipeline: dag_pipeline_20251112063622","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:57:15.319289","level":"info","event":"Final status: success","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:57:15.319455","level":"info","event":"Pipeline completed at: 2025-11-12T06:57:15.319356","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:57:15.319597","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}

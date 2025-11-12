@@ -1,0 +1,100 @@
+{"timestamp":"2025-11-12T06:36:24.958229","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-12T06:36:24.958962","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-12T06:36:28.015958","level":"info","event":"Seeding bronze...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:36:28.016641","level":"info","event":"Checking Trino connection (attempt 1/10)...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:36:34.817917","level":"info","event":"Trino connection successful and catalog accessible!","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:36:34.828601","level":"info","event":"Waiting 10s for Trino to fully stabilize...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:36:44.841960","level":"info","event":"Seeding raw_customer_events...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:36:44.908054","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:36:44.982651","level":"info","event":"Executing dbt command: seed --select raw_customer_events --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:36:45.602084Z","level":"info","event":"\u001b[0m06:36:45  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:45.816875","level":"info","event":"keyring module not found. OAuth2 token will not be stored in keyring.","logger":"trino.auth"}
+{"timestamp":"2025-11-12T06:36:45.818331","level":"info","event":"keyring module not found. OAuth2 token will not be stored in keyring.","logger":"trino.auth"}
+{"timestamp":"2025-11-12T06:36:46.319989Z","level":"info","event":"\u001b[0m06:36:46  Registered adapter: trino=1.9.3","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.422971Z","level":"info","event":"\u001b[0m06:36:47  Found 13 models, 8 seeds, 18 data tests, 456 macros","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.430750Z","level":"info","event":"\u001b[0m06:36:47","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.431610Z","level":"info","event":"\u001b[0m06:36:47  Concurrency: 4 threads (target='dev')","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.432557Z","level":"info","event":"\u001b[0m06:36:47","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.480616Z","level":"info","event":"\u001b[0m06:36:47  [\u001b[33mWARNING\u001b[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.480865Z","level":"info","event":"You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:47.480969Z","level":"info","event":"Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:36:52.778082Z","level":"info","event":"\u001b[0m06:36:52  1 of 1 START seed file bronze.raw_customer_events .............................. [RUN]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.151694Z","level":"info","event":"\u001b[0m06:38:05  1 of 1 OK loaded seed file bronze.raw_customer_events .......................... [\u001b[32mCREATE 12000\u001b[0m in 72.52s]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.183150Z","level":"info","event":"\u001b[0m06:38:05","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.183767Z","level":"info","event":"\u001b[0m06:38:05  Finished running 1 seed in 0 hours 1 minutes and 17.75 seconds (77.75s).","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.271593Z","level":"info","event":"\u001b[0m06:38:05","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.273243Z","level":"info","event":"\u001b[0m06:38:05  \u001b[32mCompleted successfully\u001b[0m","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.274016Z","level":"info","event":"\u001b[0m06:38:05","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.275580Z","level":"info","event":"\u001b[0m06:38:05  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:05.324743","level":"info","event":"dbt command executed successfully","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:38:05.325827","level":"info","event":"Successfully seeded raw_customer_events","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:38:10.345376","level":"info","event":"Seeding raw_inventory_snapshots...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:38:10.353157","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:38:10.358480","level":"info","event":"Executing dbt command: seed --select raw_inventory_snapshots --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:38:10.451212Z","level":"info","event":"\u001b[0m06:38:10  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.502388Z","level":"info","event":"\u001b[0m06:38:10  Registered adapter: trino=1.9.3","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.785379Z","level":"info","event":"\u001b[0m06:38:10  Found 13 models, 8 seeds, 18 data tests, 456 macros","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.789732Z","level":"info","event":"\u001b[0m06:38:10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.791482Z","level":"info","event":"\u001b[0m06:38:10  Concurrency: 4 threads (target='dev')","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.792396Z","level":"info","event":"\u001b[0m06:38:10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.805433Z","level":"info","event":"\u001b[0m06:38:10  [\u001b[33mWARNING\u001b[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.805614Z","level":"info","event":"You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:10.805747Z","level":"info","event":"Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:38:12.422818Z","level":"info","event":"\u001b[0m06:38:12  1 of 1 START seed file bronze.raw_inventory_snapshots .......................... [RUN]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.154567Z","level":"info","event":"\u001b[0m06:41:56  1 of 1 OK loaded seed file bronze.raw_inventory_snapshots ...................... [\u001b[32mCREATE 10000\u001b[0m in 223.57s]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.317760Z","level":"info","event":"\u001b[0m06:41:56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.319702Z","level":"info","event":"\u001b[0m06:41:56  Finished running 1 seed in 0 hours 3 minutes and 45.52 seconds (225.52s).","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.507513Z","level":"info","event":"\u001b[0m06:41:56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.511504Z","level":"info","event":"\u001b[0m06:41:56  \u001b[32mCompleted successfully\u001b[0m","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.513206Z","level":"info","event":"\u001b[0m06:41:56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.515026Z","level":"info","event":"\u001b[0m06:41:56  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:41:56.585110","level":"info","event":"dbt command executed successfully","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:41:56.587556","level":"info","event":"Successfully seeded raw_inventory_snapshots","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:42:01.599693","level":"info","event":"Seeding raw_payment_transactions...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:42:01.649852","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:42:01.652644","level":"info","event":"Executing dbt command: seed --select raw_payment_transactions --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:42:02.017664Z","level":"info","event":"\u001b[0m06:42:01  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.108530Z","level":"info","event":"\u001b[0m06:42:02  Registered adapter: trino=1.9.3","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.384329Z","level":"info","event":"\u001b[0m06:42:02  Found 13 models, 8 seeds, 18 data tests, 456 macros","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.387854Z","level":"info","event":"\u001b[0m06:42:02","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.390448Z","level":"info","event":"\u001b[0m06:42:02  Concurrency: 4 threads (target='dev')","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.390681Z","level":"info","event":"\u001b[0m06:42:02","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.400251Z","level":"info","event":"\u001b[0m06:42:02  [\u001b[33mWARNING\u001b[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.400401Z","level":"info","event":"You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:02.400485Z","level":"info","event":"Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:42:04.998953Z","level":"info","event":"\u001b[0m06:42:04  1 of 1 START seed file bronze.raw_payment_transactions ......................... [RUN]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.465868Z","level":"info","event":"\u001b[0m06:44:48  1 of 1 OK loaded seed file bronze.raw_payment_transactions ..................... [\u001b[32mCREATE 15000\u001b[0m in 163.45s]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.486321Z","level":"info","event":"\u001b[0m06:44:48","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.487855Z","level":"info","event":"\u001b[0m06:44:48  Finished running 1 seed in 0 hours 2 minutes and 46.09 seconds (166.09s).","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.546816Z","level":"info","event":"\u001b[0m06:44:48","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.548610Z","level":"info","event":"\u001b[0m06:44:48  \u001b[32mCompleted successfully\u001b[0m","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.549086Z","level":"info","event":"\u001b[0m06:44:48","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:48.550359Z","level":"info","event":"\u001b[0m06:44:48  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:51.258293","level":"info","event":"dbt command executed successfully","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:44:51.262079","level":"info","event":"Successfully seeded raw_payment_transactions","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:44:56.265388","level":"info","event":"Seeding raw_support_tickets...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:44:56.322253","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:44:56.325139","level":"info","event":"Executing dbt command: seed --select raw_support_tickets --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:44:56.402777Z","level":"info","event":"\u001b[0m06:44:56  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.585304Z","level":"info","event":"\u001b[0m06:44:56  Registered adapter: trino=1.9.3","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.858063Z","level":"info","event":"\u001b[0m06:44:56  Found 13 models, 8 seeds, 18 data tests, 456 macros","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.862878Z","level":"info","event":"\u001b[0m06:44:56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.863673Z","level":"info","event":"\u001b[0m06:44:56  Concurrency: 4 threads (target='dev')","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.864062Z","level":"info","event":"\u001b[0m06:44:56","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.871256Z","level":"info","event":"\u001b[0m06:44:56  [\u001b[33mWARNING\u001b[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.871548Z","level":"info","event":"You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:56.871631Z","level":"info","event":"Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:44:58.743525Z","level":"info","event":"\u001b[0m06:44:58  1 of 1 START seed file bronze.raw_support_tickets .............................. [RUN]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.782123Z","level":"info","event":"\u001b[0m06:55:10  1 of 1 OK loaded seed file bronze.raw_support_tickets .......................... [\u001b[32mCREATE 8000\u001b[0m in 612.02s]","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.827505Z","level":"info","event":"\u001b[0m06:55:10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.828328Z","level":"info","event":"\u001b[0m06:55:10  Finished running 1 seed in 0 hours 10 minutes and 13.96 seconds (613.96s).","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.966088Z","level":"info","event":"\u001b[0m06:55:10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.970069Z","level":"info","event":"\u001b[0m06:55:10  \u001b[32mCompleted successfully\u001b[0m","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.973625Z","level":"info","event":"\u001b[0m06:55:10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:10.974907Z","level":"info","event":"\u001b[0m06:55:10  Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-12T06:55:12.497600","level":"info","event":"dbt command executed successfully","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-12T06:55:12.500233","level":"info","event":"Successfully seeded raw_support_tickets","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-12T06:55:17.510692","level":"info","event":"Done. Returned value was: {'status': 'success', 'layer': 'bronze_seed', 'pipeline_id': 'dag_pipeline_20251112063622', 'timestamp': '2025-11-12T06:55:17.502534'}","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator"}
+{"timestamp":"2025-11-12T06:55:17.519251","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019a76c6-d032-776f-84a5-b8ebb6cdd8bc'), task_id='seed_bronze', dag_id='ecommerce_dag_pipeline', run_id='scheduled__2025-11-11T18:00:00+00:00', try_number=1, map_index=-1, hostname='1b81b27b1849', context_carrier={}, task=<Task(_PythonDecoratedOperator): seed_bronze>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=2, start_date=datetime.datetime(2025, 11, 12, 6, 36, 23, 789503, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None, log_url='http://localhost:8080/dags/ecommerce_dag_pipeline/runs/scheduled__2025-11-11T18%3A00%3A00%2B00%3A00/tasks/seed_bronze?try_number=1')","logger":"task"}
+{"timestamp":"2025-11-12T06:55:18.184484Z","level":"error","event":"/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 2 leaked semaphore objects to clean up at shutdown","chan":"stderr","logger":"task"}
+{"timestamp":"2025-11-12T06:55:18.184869Z","level":"error","event":"  warnings.warn('resource_tracker: There appear to be %d '","chan":"stderr","logger":"task"}

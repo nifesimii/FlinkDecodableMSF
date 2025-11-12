@@ -1,0 +1,26 @@
+{"timestamp":"2025-11-11T15:41:15.232770","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-11T15:41:15.233840","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-11T15:41:18.038824","level":"info","event":"Seeding bronze...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:18.039200","level":"info","event":"Checking Trino connection (attempt 1/10)...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:19.167597","level":"info","event":"Trino connection successful and catalog accessible!","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:19.173307","level":"info","event":"Waiting 10s for Trino to fully stabilize...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:29.184541","level":"info","event":"Seeding raw_customer_events...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:29.252082","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:29.281282","level":"info","event":"Executing dbt command: seed --select raw_customer_events --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:30.047323Z","level":"info","event":"\u001b[0m15:41:30  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:30.088472Z","level":"info","event":"\u001b[0m15:41:30  Encountered an error:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:30.089487Z","level":"info","event":"Runtime Error","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:30.089731Z","level":"info","event":"  The profile 'ecommerce_dbt' does not have a target named 'dev'. The valid target names for this profile are:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:30.090340Z","level":"info","event":"   - trino","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:31.330725","level":"error","event":"dbt command failed!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:31.331225","level":"error","event":"Exception: Runtime Error\n  The profile 'ecommerce_dbt' does not have a target named 'dev'. The valid target names for this profile are:\n   - trino","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:31.332662","level":"warning","event":"Attempt 1 failed for raw_customer_events: dbt command failed: seed --select raw_customer_events --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt. Retrying...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-11T15:41:36.481417Z","level":"error","event":"Server indicated the task shouldn't be running anymore. Terminating process","detail":{"detail":{"reason":"not_running","message":"TI is no longer in the running state and task should terminate","current_state":"failed"}},"logger":"task"}
+{"timestamp":"2025-11-11T15:41:41.336527","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:41.342754","level":"info","event":"Executing dbt command: seed --select raw_customer_events --full-refresh --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-11T15:41:41.402368Z","level":"info","event":"\u001b[0m15:41:41  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:41.406014Z","level":"info","event":"\u001b[0m15:41:41  Encountered an error:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:41.406261Z","level":"info","event":"Runtime Error","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:41.407490Z","level":"info","event":"  The profile 'ecommerce_dbt' does not have a target named 'dev'. The valid target names for this profile are:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:41.407786Z","level":"info","event":"   - trino","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-11T15:41:46.559079Z","level":"error","event":"Task killed!","logger":"task"}

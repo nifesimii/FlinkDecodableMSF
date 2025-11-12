@@ -1,0 +1,17 @@
+{"timestamp":"2025-11-10T12:14:25.897791","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-11-10T12:14:25.898962","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_pipelines.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-11-10T12:14:30.222853","level":"warning","event":"Seeding failed, continuing with transformation... Unknown error occurred","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-10T12:14:30.223134","level":"info","event":"Transforming bronze...","logger":"unusual_prefix_3d820e97e8ed00078a610b28b7463a7da10c0581_dag_pipelines"}
+{"timestamp":"2025-11-10T12:14:30.223634","level":"warning","event":"DbtOperator.execute cannot be called outside of the Task Runner!","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-10T12:14:30.225634","level":"info","event":"Executing dbt command: run --select tag:bronze --project-dir /opt/airflow/dags/ecommerce_dbt --profiles-dir /opt/airflow/dags/ecommerce_dbt","logger":"airflow.task.operators.operators.dbt_operator.DbtOperator"}
+{"timestamp":"2025-11-10T12:14:30.382587Z","level":"info","event":"\u001b[0m12:14:30  Running with dbt=1.10.10","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:30.461676","level":"info","event":"keyring module not found. OAuth2 token will not be stored in keyring.","logger":"trino.auth"}
+{"timestamp":"2025-11-10T12:14:30.463904","level":"info","event":"keyring module not found. OAuth2 token will not be stored in keyring.","logger":"trino.auth"}
+{"timestamp":"2025-11-10T12:14:30.934581Z","level":"info","event":"\u001b[0m12:14:30  Registered adapter: trino=1.9.3","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.414711Z","level":"info","event":"\u001b[0m12:14:32  Found 13 models, 4 seeds, 18 data tests, 456 macros","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.511364Z","level":"info","event":"\u001b[0m12:14:32","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.534477Z","level":"info","event":"\u001b[0m12:14:32  Concurrency: 1 threads (target='trino')","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.539929Z","level":"info","event":"\u001b[0m12:14:32","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.789631Z","level":"info","event":"\u001b[0m12:14:32  [\u001b[33mWARNING\u001b[0m]: SSL certificate validation is disabled by default. It is legacy behavior which will be changed in future releases. It is strongly advised to enable `require_certificate_validation` flag or explicitly set `cert` configuration to `True` for security reasons. You may receive an error after that if your SSL setup is incorrect.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.790320Z","level":"info","event":"You may opt into the new behavior sooner by setting `flags.require_certificate_validation` to `True` in `dbt_project.yml`.","chan":"stdout","logger":"task"}
+{"timestamp":"2025-11-10T12:14:32.790792Z","level":"info","event":"Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.","chan":"stdout","logger":"task"}
